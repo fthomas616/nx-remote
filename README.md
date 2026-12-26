@@ -4,6 +4,12 @@ A free, open-source Android remote control for the **Samsung NX500**, to replace
 
 **Unofficial.** Not made, approved or supported by Samsung. Use it at your own risk.
 
+<p>
+<img src="docs/promo/NX-Remote-promo-15s.gif" width="720" alt="15-second tour of NX Remote, ending with a 9-point focus stack">
+</p>
+
+[Download the 15-second video with music (mp4)](https://github.com/fthomas616/nx-remote/raw/main/docs/promo/NX-Remote-promo-15s.mp4). The focus-stack scene is an illustration drawn over an example photo, not a recording from a camera. Example photo: Krzysztof Popławski, CC BY 4.0.
+
 ## Screenshots
 
 <p>
