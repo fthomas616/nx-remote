@@ -1,0 +1,738 @@
+[
+ {
+  "id": "01",
+  "title": "Bird in flight",
+  "img": "01-bird.jpg",
+  "lens": "Tamron 75-250 at 200-250 mm. Big, close birds: 85 f/1.4",
+  "mode": "M",
+  "ss": "1/2000",
+  "av": "8",
+  "iso": "Auto",
+  "isoAlt": "800",
+  "ev": null,
+  "meter": "Multi",
+  "wb": null,
+  "drive": "burst",
+  "timer": 0,
+  "hand": [
+   "Aperture: set f/8 on the lens ring (the camera cannot set it on this lens)",
+   "Focus: manual, Focus Peaking on",
+   "If ISO Auto is not offered in M: ISO 800 in sun, 1600 under cloud"
+  ],
+  "how": [
+   "Pick a spot the birds keep passing: a perch, a shoreline, a feeder.",
+   "Focus by hand on that spot and leave the ring alone.",
+   "Follow a bird in and hold the shutter as it crosses the spot.",
+   "Keep the sun behind you."
+  ],
+  "adjust": [
+   "Wing tips blurred: 1/3200.",
+   "Whole bird soft: focus missed. Go to f/11 and let ISO rise.",
+   "Bird dark against the sky: raise ISO one step.",
+   "Too grainy: 1/1250 for large, slow birds."
+  ],
+  "credit": "Alexis Lours, CC BY 4.0",
+  "need": "Long lens, 200 mm or more",
+  "fl0": 200,
+  "fl1": 400,
+  "want": ""
+ },
+ {
+  "id": "02",
+  "title": "Car sharp, background blurred",
+  "img": "02-car.jpg",
+  "lens": "16-50 at 50 mm from the roadside. From further back: 85 f/1.4",
+  "mode": "S",
+  "ss": "1/100",
+  "av": null,
+  "iso": "100",
+  "isoAlt": null,
+  "ev": null,
+  "meter": "Multi",
+  "wb": null,
+  "drive": "burst",
+  "timer": 0,
+  "hand": [
+   "Focus: Continuous AF on the camera body, focus box in the centre"
+  ],
+  "how": [
+   "Stand side-on to the road so the car crosses in front of you.",
+   "Feet planted, turn from the waist.",
+   "Pick the car up early and follow it smoothly.",
+   "Press as it passes and keep turning after the last click."
+  ],
+  "adjust": [
+   "Car blurred too: 1/160, then work back down.",
+   "Background not streaked enough: 1/60, then 1/40 for town traffic.",
+   "Too bright in sun: the lens has run out of small apertures. Shoot in shade or near sunset.",
+   "Blur smeared up and down: turn OIS off.",
+   "Expect one keeper in ten at first."
+  ],
+  "credit": "Mandula, CC BY-SA 4.0",
+  "need": "Standard to short telephoto lens, 40-85 mm",
+  "fl0": 40,
+  "fl1": 85,
+  "want": ""
+ },
+ {
+  "id": "03",
+  "title": "Runner sharp, background blurred",
+  "img": "03-runner.jpg",
+  "lens": "85 f/1.4. Second choice: 16-50 at 50 mm",
+  "mode": "A",
+  "ss": null,
+  "av": "2",
+  "iso": "100",
+  "isoAlt": null,
+  "ev": null,
+  "meter": "Multi",
+  "wb": null,
+  "drive": "burst",
+  "timer": 0,
+  "hand": [
+   "Focus: Continuous AF on the camera body, Selection AF box on the chest or face",
+   "Under cloud: raise ISO until the shutter reads 1/1000 or faster"
+  ],
+  "how": [
+   "Stand so the runner is 8 to 10 m away and the background is far behind them.",
+   "Shoot from waist height.",
+   "Hold the half-press as they approach, then fire a burst."
+  ],
+  "adjust": [
+   "Shutter stuck at 1/6000 and too bright: f/2.8.",
+   "Shutter below 1/1000: raise ISO.",
+   "Face soft, shirt sharp: f/2.8 for more depth.",
+   "Background not blurred enough: move closer, or find a more distant background."
+  ],
+  "credit": "Clément Bucco-Lechat, CC BY-SA 3.0",
+  "need": "Short telephoto with a wide aperture: 50-100 mm at f/2 or wider",
+  "fl0": 50,
+  "fl1": 100,
+  "want": "f"
+ },
+ {
+  "id": "04",
+  "title": "Cyclist or motorcycle, background blurred",
+  "img": "04-cycle.jpg",
+  "lens": "16-50 at 35-50 mm. Motorcycle from a safe distance: 85 f/1.4",
+  "mode": "S",
+  "ss": "1/40",
+  "av": null,
+  "iso": "100",
+  "isoAlt": null,
+  "ev": null,
+  "meter": "Multi",
+  "wb": null,
+  "drive": "burst",
+  "timer": 0,
+  "hand": [
+   "Focus: Continuous AF on the camera body",
+   "Motorcycle: start at 1/125, not 1/40"
+  ],
+  "how": [
+   "Stand side-on so the rider crosses in front of you.",
+   "Feet planted, turn from the waist.",
+   "Follow smoothly and keep turning after the last click."
+  ],
+  "adjust": [
+   "Rider blurred: cyclist 1/60, motorcycle 1/200.",
+   "Not enough streak: cyclist 1/30, then 1/15 if they pass close.",
+   "Wheels look frozen: the shutter is too fast, go slower."
+  ],
+  "credit": "Carlos Delgado, CC BY-SA 3.0",
+  "need": "Standard lens, 35-50 mm",
+  "fl0": 35,
+  "fl1": 50,
+  "want": ""
+ },
+ {
+  "id": "05",
+  "title": "Building silhouette, sun behind",
+  "img": "05-silhouette.jpg",
+  "lens": "16-50. Distant skyline: Tamron 75-250",
+  "mode": "A",
+  "ss": null,
+  "av": "8",
+  "iso": "100",
+  "isoAlt": null,
+  "ev": "0",
+  "meter": "Spot",
+  "wb": null,
+  "drive": "single",
+  "timer": 0,
+  "hand": [
+   "Focus: Single AF on the edge of the building",
+   "Meter on bright sky beside the sun, not the sun itself"
+  ],
+  "how": [
+   "Go in the hour after sunrise or before sunset.",
+   "Pick a building with a strong outline: towers, spires, a roofline.",
+   "Stand so the building hides the sun, or most of it.",
+   "Meter on the sky, hold the half-press, reframe, shoot."
+  ],
+  "adjust": [
+   "Building still shows detail: EV −1.",
+   "Sky washed out: EV −0.7 more.",
+   "Want rays from the sun: f/16, with the sun just peeking past an edge.",
+   "Coloured blobs in the picture: hide more of the sun.",
+   "Do not leave the camera pointed at a high midday sun for long."
+  ],
+  "credit": "Andrew Fogg, CC BY 2.0",
+  "need": "Any wide to standard lens. Distant skyline: a long lens",
+  "fl0": 16,
+  "fl1": 50,
+  "want": ""
+ },
+ {
+  "id": "06",
+  "title": "Light trails",
+  "img": "06-trails.jpg",
+  "lens": "16-50 at 16-24 mm. Tripod",
+  "mode": "M",
+  "ss": "15",
+  "av": "11",
+  "iso": "100",
+  "isoAlt": null,
+  "ev": null,
+  "meter": "Multi",
+  "wb": null,
+  "drive": "single",
+  "timer": 2,
+  "hand": [
+   "Focus: Single AF on a street light, then switch to Manual",
+   "OIS off"
+  ],
+  "how": [
+   "Go about 30 minutes after sunset, while the sky still has some blue.",
+   "Stand on a bridge or beside a bend so the trails lead into the picture.",
+   "Start the exposure just before cars enter the frame."
+  ],
+  "adjust": [
+   "Trails short or broken: 30 s.",
+   "Street lights blown out: f/16.",
+   "Whole scene dark: f/8.",
+   "Thin traffic: Bulb on the camera body, hold 45 to 90 s at f/16."
+  ],
+  "credit": "Krzysztof Popławski, CC BY 4.0",
+  "need": "Wide lens, 16-24 mm. Tripod",
+  "fl0": 14,
+  "fl1": 24,
+  "want": ""
+ },
+ {
+  "id": "07",
+  "title": "Fireworks",
+  "img": "07-fireworks.jpg",
+  "lens": "16-50 at 16-30 mm. Tripod",
+  "mode": "M",
+  "ss": "4",
+  "av": "11",
+  "iso": "100",
+  "isoAlt": null,
+  "ev": null,
+  "meter": "Multi",
+  "wb": null,
+  "drive": "single",
+  "timer": 0,
+  "hand": [
+   "Focus: Manual, set on a distant light before the show",
+   "OIS off",
+   "Long Term NR off, so the camera is ready for the next burst"
+  ],
+  "how": [
+   "Frame wide and include something on the ground: water, a skyline.",
+   "Shoot the first minutes hard. Smoke builds up later.",
+   "Press as the shell goes up."
+  ],
+  "adjust": [
+   "Bursts white and washed out: f/16. Aperture controls burst brightness.",
+   "Bursts thin and dim: f/8.",
+   "Trails too short: 6 to 8 s.",
+   "Sky turning grey or orange: shorter shutter.",
+   "Bulb on the camera body: hold from launch until the burst fades, 3 to 6 s."
+  ],
+  "credit": "Илья Бунин, CC BY-SA 4.0",
+  "need": "Wide lens, 16-30 mm. Tripod",
+  "fl0": 14,
+  "fl1": 30,
+  "want": ""
+ },
+ {
+  "id": "08",
+  "title": "Silky water",
+  "img": "08-water.jpg",
+  "lens": "16-50. Tripod",
+  "mode": "S",
+  "ss": "1/2",
+  "av": null,
+  "iso": "100",
+  "isoAlt": null,
+  "ev": null,
+  "meter": "Multi",
+  "wb": null,
+  "drive": "single",
+  "timer": 2,
+  "hand": [
+   "Focus: Single AF on a rock at the water's edge",
+   "OIS off"
+  ],
+  "how": [
+   "Go on an overcast day, or when the water is in shade.",
+   "Check the first shot for flashing white areas in the water."
+  ],
+  "adjust": [
+   "Want some texture left: 1/4 s.",
+   "Want mist: 2 to 4 s.",
+   "Too bright, aperture reading blinking: too much light. Wait for shade or use an ND filter."
+  ],
+  "credit": "Frank Schulenburg, CC BY-SA 4.0",
+  "need": "Wide to standard lens. Tripod",
+  "fl0": 16,
+  "fl1": 50,
+  "want": ""
+ },
+ {
+  "id": "09",
+  "title": "Stars",
+  "img": "09-stars.jpg",
+  "lens": "16-50 at 16 mm. Tripod",
+  "mode": "M",
+  "ss": "20",
+  "av": "wide",
+  "iso": "3200",
+  "isoAlt": null,
+  "ev": null,
+  "meter": "Multi",
+  "wb": "Daylight",
+  "drive": "single",
+  "timer": 2,
+  "hand": [
+   "Focus: Manual, MF Assist x8 on a bright star, turn until it is smallest",
+   "Quality RAW + JPEG if you edit afterwards",
+   "OIS off"
+  ],
+  "how": [
+   "Go on a moonless night, away from town lights.",
+   "Include a tree, ridge or building at the bottom of the frame."
+  ],
+  "adjust": [
+   "Stars are short dashes: 15 s.",
+   "Sky too dark: ISO 6400.",
+   "Sky orange or grey: too near town lights, ISO 1600.",
+   "f/3.5 is slow for stars, so expect grain."
+  ],
+  "credit": "Santa Monica Mountains National Recreation Area, Public domain",
+  "need": "Your widest lens at its widest aperture. Tripod",
+  "fl0": 10,
+  "fl1": 16,
+  "want": "f"
+ },
+ {
+  "id": "10",
+  "title": "Close-up",
+  "img": "10-closeup.jpg",
+  "lens": "Micro-Nikkor 55 f/2.8. Tripod strongly advised",
+  "mode": "A",
+  "ss": null,
+  "av": "8",
+  "iso": "200",
+  "isoAlt": null,
+  "ev": null,
+  "meter": "Multi",
+  "wb": null,
+  "drive": "single",
+  "timer": 2,
+  "hand": [
+   "Aperture: set f/8 on the lens ring (the camera cannot set it on this lens)",
+   "Focus: Manual, MF Assist x8"
+  ],
+  "how": [
+   "Go early: dew, frost and no wind.",
+   "Put the background far behind the subject so it blurs to a plain colour.",
+   "Focus on the nearest important edge."
+  ],
+  "adjust": [
+   "Only a sliver sharp: f/11, then f/16.",
+   "Background too busy: f/4, or move for a cleaner background.",
+   "Subject swaying: raise ISO until the shutter is 1/250 or faster.",
+   "Sharp front to back: shoot a stack at f/5.6, turning the focus ring a hair between frames, and fuse it in LAPSTACK."
+  ],
+  "credit": "Ermell, CC BY-SA 4.0",
+  "need": "Close-up (macro) lens. Tripod strongly advised",
+  "fl0": 50,
+  "fl1": 105,
+  "want": "m"
+ },
+ {
+  "id": "11",
+  "title": "Portrait with blurred lights",
+  "img": "11-bokeh.jpg",
+  "lens": "85 f/1.4",
+  "mode": "A",
+  "ss": null,
+  "av": "wide",
+  "iso": "Auto",
+  "isoAlt": "1600",
+  "ev": null,
+  "meter": "Multi",
+  "wb": null,
+  "drive": "single",
+  "timer": 0,
+  "hand": [
+   "Focus: Single AF, small box on the nearer eye",
+   "Keep the shutter reading at 1/100 or faster"
+  ],
+  "how": [
+   "Go at dusk or after dark, with street or string lights well behind the person.",
+   "Stand the person close to you and far from the lights.",
+   "Light the face with what is there: a shop window, a street lamp, a phone screen.",
+   "Focus on the eye and shoot."
+  ],
+  "adjust": [
+   "Light balls too small: move the person further from the lights, or step closer to the person.",
+   "Face too dark: move them nearer a light before raising ISO.",
+   "Picture blurred: raise ISO until the shutter reads 1/100 or faster.",
+   "Eyes soft at f/1.4: go to f/2."
+  ],
+  "credit": "Julian Schröpel, CC BY-SA 3.0",
+  "need": "Short telephoto with a wide aperture: 50-100 mm at f/2 or wider",
+  "fl0": 50,
+  "fl1": 100,
+  "want": "f"
+ },
+ {
+  "id": "12",
+  "title": "Blue-hour city",
+  "img": "12-bluehour.jpg",
+  "lens": "16-50 at 16-35 mm. Tripod",
+  "mode": "A",
+  "ss": null,
+  "av": "8",
+  "iso": "100",
+  "isoAlt": null,
+  "ev": "-0.7",
+  "meter": "Multi",
+  "wb": null,
+  "drive": "single",
+  "timer": 2,
+  "hand": [
+   "Focus: Single AF on a lit building, then switch to Manual",
+   "OIS off"
+  ],
+  "how": [
+   "Be set up by sunset. The blue lasts from a few minutes to about 45.",
+   "Shoot every few minutes as the sky darkens and the lights come up.",
+   "The best frame is usually when sky and windows are equally bright."
+  ],
+  "adjust": [
+   "Lights and windows blown out: EV −1.3, then −2.",
+   "Want car trails as well: f/11 or f/16 so the shutter runs past 5 s.",
+   "Shutter reading stuck at 30 s and still dark: open to f/5.6 or raise ISO to 400.",
+   "Sky already black: you are past the window. Use Light trails."
+  ],
+  "credit": "Basile Morin, CC BY-SA 4.0",
+  "need": "Wide lens, 16-35 mm. Tripod",
+  "fl0": 14,
+  "fl1": 35,
+  "want": ""
+ },
+ {
+  "id": "13",
+  "title": "Sun rays through trees",
+  "img": "13-rays.jpg",
+  "lens": "16-50",
+  "mode": "A",
+  "ss": null,
+  "av": "11",
+  "iso": "100",
+  "isoAlt": null,
+  "ev": "-1",
+  "meter": "Multi",
+  "wb": null,
+  "drive": "single",
+  "timer": 0,
+  "hand": [
+   "Focus: Single AF on a tree trunk",
+   "Clean the front of the lens first: dust shows against the sun"
+  ],
+  "how": [
+   "Go early or late, best with mist or after rain. Rays need something in the air.",
+   "Hide most of the sun behind a trunk or branch.",
+   "Keep a dark background behind the rays so they stand out."
+  ],
+  "adjust": [
+   "Rays washed out: EV −1.7 or −2.",
+   "Forest too black: EV −0.3, or set a 3-shot bracket.",
+   "Want a star shape from the sun: f/16 to f/22, with the sun just peeking past an edge.",
+   "Shutter too slow to hold steady at f/16: raise ISO to 400 or 800.",
+   "Do not look at the sun through the lens or leave the camera aimed at it."
+  ],
+  "credit": "Boudewijn Pelt, CC BY-SA 4.0",
+  "need": "Wide to standard lens",
+  "fl0": 14,
+  "fl1": 50,
+  "want": ""
+ },
+ {
+  "id": "14",
+  "title": "Zoom burst",
+  "img": "14-zoomburst.jpg",
+  "lens": "Tamron 75-250, turning the zoom by hand. Tripod",
+  "mode": "M",
+  "ss": "1",
+  "av": null,
+  "iso": "100",
+  "isoAlt": null,
+  "ev": null,
+  "meter": "Multi",
+  "wb": null,
+  "drive": "single",
+  "timer": 2,
+  "hand": [
+   "Aperture: set f/11 on the lens ring (the camera cannot set it on this lens)",
+   "Focus: Manual, set before you start",
+   "The 2 s timer gives you time to get a hand on the zoom"
+  ],
+  "how": [
+   "Go at dusk, in deep shade or among lit signs at night. Full sun is too bright for 1 s.",
+   "Put the subject dead centre.",
+   "Hold still for the first part of the exposure, then zoom smoothly to the end.",
+   "Try both directions: in and out look different."
+  ],
+  "adjust": [
+   "Streaks too short: 2 s, or zoom through more of the range.",
+   "Too bright: f/16 or f/22 on the ring, or wait for less light.",
+   "Too dark: f/5.6 on the ring, or ISO 400.",
+   "No sharp centre: pause longer before you start to zoom.",
+   "Lines wobble: the tripod moved. Zoom more gently.",
+   "The 16-50 has a motor zoom. Whether it will zoom during an exposure has not been tried."
+  ],
+  "credit": "Jonathan Miske, CC BY-SA 2.0",
+  "need": "Zoom lens with a zoom ring you turn by hand. Tripod",
+  "fl0": 50,
+  "fl1": 250,
+  "want": "r"
+ },
+ {
+  "id": "15",
+  "title": "Star trails",
+  "img": "15-startrails.jpg",
+  "lens": "16-50 at 16 mm. Tripod",
+  "mode": "M",
+  "ss": "30",
+  "av": "wide",
+  "iso": "400",
+  "isoAlt": null,
+  "ev": null,
+  "meter": "Multi",
+  "wb": "Daylight",
+  "drive": "single",
+  "timer": 0,
+  "hand": [
+   "Focus: Manual, MF Assist x8 on a bright star, turn until it is smallest",
+   "Long Term NR off, or the camera pauses 30 s after every frame",
+   "OIS off",
+   "Interval on the main screen: every 33 s, until Stop"
+  ],
+  "how": [
+   "Go on a clear, moonless night with a full battery.",
+   "Include a tree, ridge or building at the bottom of the frame.",
+   "Take one test frame. Stars should just show.",
+   "Start the Interval and let it run an hour or more: about 110 frames an hour.",
+   "On the computer, stack the frames with a lighten blend to join the trails."
+  ],
+  "adjust": [
+   "Stars barely show in the test frame: ISO 800.",
+   "Sky orange or grey: ISO 200, or go somewhere darker.",
+   "Small gaps in the trails: these come from the pause between frames. More frames hide them.",
+   "One long shot instead: Bulb on the camera body, f/5.6, ISO 200, hold 10 to 30 minutes."
+  ],
+  "credit": "Fausto Lubatti, CC BY-SA 4.0",
+  "need": "Your widest lens. Tripod",
+  "fl0": 10,
+  "fl1": 16,
+  "want": "f"
+ },
+ {
+  "id": "16",
+  "title": "Still person, moving crowd",
+  "img": "16-crowd.jpg",
+  "lens": "16-50 at 16-35 mm. Tripod",
+  "mode": "S",
+  "ss": "1",
+  "av": null,
+  "iso": "100",
+  "isoAlt": null,
+  "ev": null,
+  "meter": "Multi",
+  "wb": null,
+  "drive": "single",
+  "timer": 2,
+  "hand": [
+   "Focus: Single AF on the person standing still",
+   "OIS off"
+  ],
+  "how": [
+   "Go at dusk, on an overcast day or indoors: a station, a market, a crossing.",
+   "Have your person brace against a post or rail and hold still.",
+   "Shoot as the crowd flows past them."
+  ],
+  "adjust": [
+   "Crowd not blurred enough: 2 s.",
+   "Crowd has vanished into mist: 1/2 s.",
+   "Your person is soft too: 1/2 s, and ask them to hold their breath.",
+   "Too bright, aperture reading blinking: too much light. In daylight this needs an ND filter of about 6 stops."
+  ],
+  "credit": "Benh LIEU SONG, CC BY-SA 2.0",
+  "need": "Wide lens, 16-35 mm. Tripod",
+  "fl0": 14,
+  "fl1": 35,
+  "want": ""
+ },
+ {
+  "id": "17",
+  "title": "Reflections in puddles",
+  "img": "17-puddle.jpg",
+  "lens": "16-50 at 16-24 mm",
+  "mode": "A",
+  "ss": null,
+  "av": "8",
+  "iso": "200",
+  "isoAlt": null,
+  "ev": null,
+  "meter": "Multi",
+  "wb": null,
+  "drive": "single",
+  "timer": 0,
+  "hand": [
+   "Focus: on the building in the reflection, not on the water surface"
+  ],
+  "how": [
+   "Go just after rain, in still air. Dusk and night give lit reflections.",
+   "Get the camera almost down to the water.",
+   "Walk around the puddle until the building sits whole inside it."
+  ],
+  "adjust": [
+   "Grit on the surface sharp, reflection soft: focus further away.",
+   "Ripples: wait for the wind to drop.",
+   "Shutter too slow to hold steady: ISO 400 or 800.",
+   "Glare on the water: change your angle a little.",
+   "Want both the ground and the reflection sharp: f/11."
+  ],
+  "credit": "Maria Eklind, CC BY-SA 2.0",
+  "need": "Wide lens, 16-24 mm",
+  "fl0": 14,
+  "fl1": 24,
+  "want": ""
+ },
+ {
+  "id": "18",
+  "title": "Backlit leaves",
+  "img": "18-leaves.jpg",
+  "lens": "85 f/1.4. A single leaf close up: Micro-Nikkor 55",
+  "mode": "A",
+  "ss": null,
+  "av": "4",
+  "iso": "100",
+  "isoAlt": null,
+  "ev": "+0.3",
+  "meter": "Spot",
+  "wb": null,
+  "drive": "single",
+  "timer": 0,
+  "hand": [
+   "Focus: Single AF on the leaf",
+   "With the Micro-Nikkor: f/4 on the lens ring, manual focus"
+  ],
+  "how": [
+   "Put the sun behind the leaves so the light comes through them.",
+   "Find a dark background: shade or tree trunks.",
+   "Aim the spot at a glowing leaf, hold the half-press, reframe, shoot."
+  ],
+  "adjust": [
+   "Leaf looks grey or dull: EV +0.7, then +1.",
+   "Colour washed out: EV 0 or −0.3.",
+   "Background too busy: f/2.8, or move for a darker background.",
+   "Hazy, low-contrast picture: sun is striking the lens. Shade it with your hand."
+  ],
+  "credit": "Jonathan Billinger, CC BY-SA 2.0",
+  "need": "Short telephoto, 50-100 mm. A single leaf close up: a close-up lens",
+  "fl0": 50,
+  "fl1": 100,
+  "want": "f"
+ },
+ {
+  "id": "19",
+  "title": "Moon over a building",
+  "img": "19-moon.jpg",
+  "lens": "Tamron 75-250 at 250 mm. Tripod",
+  "mode": "M",
+  "ss": "1/125",
+  "av": null,
+  "iso": "100",
+  "isoAlt": null,
+  "ev": null,
+  "meter": "Multi",
+  "wb": null,
+  "drive": "single",
+  "timer": 2,
+  "hand": [
+   "Aperture: set f/11 on the lens ring (the camera cannot set it on this lens)",
+   "Focus: Manual, MF Assist x8 on the edge of the moon"
+  ],
+  "how": [
+   "Go at moonrise near full moon, while the sky still has twilight in it.",
+   "Stand a kilometre or more from the building so the moon looks large beside it.",
+   "The moon can appear 10 to 15 minutes after the listed time. Shoot as soon as it clears the skyline."
+  ],
+  "adjust": [
+   "Moon is a white disc with no detail: 1/250.",
+   "Moon dim and orange near the horizon: 1/60, or ISO 400.",
+   "Building black: you are too late. Shoot earlier in twilight, or set a 3-shot bracket 2 stops apart.",
+   "Moon soft: refocus. Keep the shutter at 1/60 or faster."
+  ],
+  "credit": "Julian Herzog, CC BY-SA 3.0",
+  "need": "Long lens, 200 mm or more. Tripod",
+  "fl0": 200,
+  "fl1": 600,
+  "want": ""
+ },
+ {
+  "id": "20",
+  "title": "Frozen water splash",
+  "img": "20-splash.jpg",
+  "lens": "85 f/1.4. Close up: Micro-Nikkor 55. Tripod",
+  "mode": "M",
+  "ss": "1/2000",
+  "av": "5.6",
+  "iso": "Auto",
+  "isoAlt": "400",
+  "ev": null,
+  "meter": "Multi",
+  "wb": null,
+  "drive": "burst",
+  "timer": 0,
+  "hand": [
+   "Focus: Manual, set on a finger held where the splash will happen",
+   "With the Micro-Nikkor: f/5.6 on the lens ring",
+   "If ISO Auto is not offered in M: ISO 400 in sun, 1600 under cloud"
+  ],
+  "how": [
+   "Work outdoors in bright daylight. Without flash, light is what freezes the water.",
+   "Use a plain, dark background so the drops show.",
+   "Drop the object from the same height each time.",
+   "Hold the shutter from just before it hits."
+  ],
+  "adjust": [
+   "Drops smeared: 1/4000.",
+   "Too dark or too grainy: 1/1000 is enough for big splashes.",
+   "Part of the splash soft: f/8.",
+   "Missing the moment: start the burst earlier."
+  ],
+  "credit": "Naitmare, CC BY 3.0",
+  "need": "Short telephoto, 50-100 mm. Tripod",
+  "fl0": 50,
+  "fl1": 100,
+  "want": "f"
+ }
+]

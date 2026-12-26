@@ -1,0 +1,7 @@
+out/
+*.apk
+*.idsig
+*.jks
+*.pass
+*.bak*
+__pycache__/
