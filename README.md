@@ -4,6 +4,21 @@ A free, open-source Android remote control for the **Samsung NX500**, to replace
 
 **Unofficial.** Not made, approved or supported by Samsung. Use it at your own risk.
 
+## Screenshots
+
+<p>
+<img src="docs/screenshots/main-light.png" width="260" alt="Main screen, Light theme">
+<img src="docs/screenshots/main-top-plate.png" width="260" alt="Main screen, Top plate theme">
+<img src="docs/screenshots/presets.png" width="260" alt="Technique presets">
+</p>
+<p>
+<img src="docs/screenshots/guides.png" width="260" alt="Composition guide list">
+<img src="docs/screenshots/interval.png" width="260" alt="Interval shooting">
+<img src="docs/screenshots/settings.png" width="260" alt="Settings">
+</p>
+
+Main screen in the Light and Top plate themes, technique presets, composition guides, interval shooting and settings. The pictures were taken in the app's layout test mode, so the live picture is an example photo and the values are stand-ins, not readings from a camera.
+
 ## What it does
 
 - **Live view** on the phone, upright or full screen with the phone sideways
